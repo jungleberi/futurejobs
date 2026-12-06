@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FUTUREJOBS™ — The least sensible jobs of the future</title>
+  <meta name="description" content="A satirical job board of the least sensible jobs of the future. Every role is based on a real public statement. Every salary is invented.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Futurejobs home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="3.2" fill="currentColor"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.4" stroke="currentColor" stroke-width="1.1" transform="rotate(-28 12 12)"/>
+        </svg>
+      </span>
+      <span class="brand__word">FUTUREJOBS<sup>™</sup></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#roles">Jobs</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#advice">Career advice</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="btn btn--small btn--primary" id="postJob">Post a job</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot"></span> FUTUREJOBS™ / EST. 2026 / 12 ROLES</p>
+        <h1>The least sensible jobs of the future.</h1>
+        <p class="hero__sub">We read 29 public statements so you don’t have to. These are the ones that made the least sense. Every role is based on a real quote. Every salary is invented. The optimism is not.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#roles">Browse the board <span aria-hidden="true">↘</span></a>
+          <a class="btn btn--ghost" href="sources.html">Read the sources <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>12</dt><dd>roles</dd></div>
+          <div><dt>6</dt><dd>dimensions</dd></div>
+          <div><dt>4</dt><dd>not human</dd></div>
+          <div><dt>1</dt><dd>asteroid</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <svg viewBox="0 0 560 560" class="orbit">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#c6ff3d" stop-opacity=".20"/>
+              <stop offset="70%" stop-color="#c6ff3d" stop-opacity=".03"/>
+              <stop offset="100%" stop-color="#c6ff3d" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#c6ff3d" stop-opacity=".7"/>
+              <stop offset="100%" stop-color="#6ee7ff" stop-opacity=".15"/>
+            </linearGradient>
+          </defs>
+          <circle cx="280" cy="280" r="250" fill="url(#glow)"/>
+          <g class="orbit__ring orbit__ring--1">
+            <circle cx="280" cy="280" r="224" fill="none" stroke="url(#ringGrad)" stroke-width="1"/>
+            <circle cx="280" cy="56" r="4.5" fill="#c6ff3d"/>
+          </g>
+          <g class="orbit__ring orbit__ring--2">
+            <circle cx="280" cy="280" r="172" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1" stroke-dasharray="2 9"/>
+            <circle cx="452" cy="280" r="3.5" fill="#6ee7ff"/>
+          </g>
+          <g class="orbit__ring orbit__ring--3">
+            <circle cx="280" cy="280" r="120" fill="none" stroke="rgba(198,255,61,.18)" stroke-width="1"/>
+            <circle cx="280" cy="160" r="3" fill="#b79cff"/>
+          </g>
+          <circle cx="280" cy="280" r="5" fill="#c6ff3d"/>
+          <text x="280" y="296" text-anchor="middle" class="orbit__big">0/10</text>
+          <text x="280" y="326" text-anchor="middle" class="orbit__small">SENSIBILITY</text>
+        </svg>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Now hiring">
+      <div class="ticker__track">
+        <span>NOW HIRING</span><i>◆</i>
+        <span>ASTEROID MINER</span><i>◆</i>
+        <span>AI COMPANION</span><i>◆</i>
+        <span>VIRTUAL CLOTHING DESIGNER</span><i>◆</i>
+        <span>PROMPT ENGINEER (ALREADY AUTOMATED)</span><i>◆</i>
+        <span>YOUR JOB (PROBABLY)</span><i>◆</i>
+        <span>NOW HIRING</span><i>◆</i>
+        <span>ASTEROID MINER</span><i>◆</i>
+        <span>AI COMPANION</span><i>◆</i>
+        <span>VIRTUAL CLOTHING DESIGNER</span><i>◆</i>
+        <span>PROMPT ENGINEER (ALREADY AUTOMATED)</span><i>◆</i>
+        <span>YOUR JOB (PROBABLY)</span><i>◆</i>
+      </div>
+    </div>
+
+    <section class="section" id="roles">
+      <div class="section__head">
+        <p class="eyebrow"><span class="dot"></span> THE BOARD / 12 ROLES</p>
+        <h2>Browse the least sensible jobs of the future.</h2>
+        <p class="section__sub">Sorted by sensibility, low to high. The sensible ones are at the bottom, where they belong.</p>
+      </div>
+
+      <div class="controls">
+        <label class="search">
+          <span class="visually-hidden">Search jobs</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input type="search" id="search" placeholder="Search by job title, buzzword, or existential threat…" autocomplete="off">
+        </label>
+
+        <div class="filters" role="group" aria-label="Filter by sector">
+          <button class="chip is-active" data-filter="all">All <span>12</span></button>
+          <button class="chip" data-filter="ai-native">AI-native <span>5</span></button>
+          <button class="chip" data-filter="ai-performed">AI-performed <span>3</span></button>
+          <button class="chip" data-filter="metaverse">Metaverse <span>1</span></button>
+          <button class="chip" data-filter="care">Care <span>1</span></button>
+          <button class="chip" data-filter="creative">Creative <span>1</span></button>
+          <button class="chip" data-filter="frontier">Frontier <span>1</span></button>
+        </div>
+
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="sens-asc">Sensibility (low to high)</option>
+            <option value="sens-desc">Sensibility (high to low)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="job-grid" id="jobGrid" aria-live="polite"></div>
+      <p class="empty" id="empty" hidden>No roles match that. Try “asteroid”, “AI”, or “dignity”.</p>
+    </section>
+
+    <section class="section section--strip" id="sectors">
+      <div class="section__head">
+        <p class="eyebrow"><span class="dot"></span> ALSO HIRING / ACTUAL JOBS</p>
+        <h2>The jobs that make sense.</h2>
+        <p class="section__sub">They are also the ones the “future jobs” discourse keeps rediscovering. We apologise for the inconvenience.</p>
+      </div>
+
+      <div class="pill-row">
+        <span class="pill">Electrician</span>
+        <span class="pill">Plumber</span>
+        <span class="pill">Carpenter</span>
+        <span class="pill">HVAC technician</span>
+        <span class="pill">Pipefitter</span>
+        <span class="pill">Welder</span>
+        <span class="pill">Solar PV technician</span>
+        <span class="pill">Nurse</span>
+        <span class="pill">Midwife</span>
+        <span class="pill">Diagnostic technician</span>
+        <span class="pill">Cybersecurity professional</span>
+        <span class="pill">Account executive</span>
+      </div>
+
+      <p class="strip-note">Every job in this strip is from a real public statement. The quotes and dates are in the research note. <em>Account executive: because AI doesn’t have a soul. The soul is yours. The quota is also yours.</em></p>
+
+      <div class="not-hiring">
+        <p class="not-hiring__label">NOT HIRING</p>
+        <div class="pill-row pill-row--dim">
+          <span class="pill pill--strike">Customer service</span>
+          <span class="pill pill--strike">Mid-level engineer</span>
+          <span class="pill pill--strike">White-collar analyst</span>
+        </div>
+        <p class="strip-note">These are the jobs the same people say are going away. Apply anyway; the AI is still training.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="eyebrow"><span class="dot"></span> HOW WE SCORE THIS</p>
+        <h2>Sensibility, explained.</h2>
+        <p class="section__sub">A completely invented metric for a completely serious point.</p>
+      </div>
+
+      <div class="score-grid">
+        <article class="score-card">
+          <p class="score-card__range">0–2 / 10</p>
+          <h3>A trillionaire will definitely do this.</h3>
+          <p>No industry, no infrastructure, no employees mentioned. The pitch is a podcast appearance and a slide about the trillionaire.</p>
+        </article>
+        <article class="score-card">
+          <p class="score-card__range">3–5 / 10</p>
+          <h3>A job title in search of a job.</h3>
+          <p>The title exists. The org chart does not. The role is either three jobs for one salary or one job for no salary.</p>
+        </article>
+        <article class="score-card">
+          <p class="score-card__range">6–10 / 10</p>
+          <h3>You could start on Monday. Suspicious.</h3>
+          <p>The job is real, needed and underpaid. It is the only kind of role on this board that is actually hiring.</p>
+        </article>
+      </div>
+      <p class="strip-note">Sensibility is invented. The quotes are not. Every listing ends with a real public statement and a source.</p>
+    </section>
+
+    <section class="section" id="advice">
+      <div class="section__head">
+        <p class="eyebrow"><span class="dot"></span> CAREER ADVICE</p>
+        <h2>Future-proof yourself.<br>Or don’t.</h2>
+      </div>
+
+      <div class="advice-grid">
+        <article class="advice-card">
+          <p class="advice-card__num">01</p>
+          <h3>Which future job is right for you?</h3>
+          <ol class="quiz">
+            <li><span>Do you want to work with your hands?</span><strong>Electrician.</strong></li>
+            <li><span>Do you want to work with people?</span><strong>Nurse.</strong></li>
+            <li><span>Do you want to work with AI?</span><strong>The AI will do it.</strong></li>
+            <li><span>Do you want to work with asteroids?</span><strong>Please call us.</strong></li>
+            <li><span>Do you want to work in the metaverse?</span><strong>Not hiring yet.</strong></li>
+            <li><span>Do you want to be an AI artist?</span><strong>You are the training data.</strong></li>
+          </ol>
+        </article>
+
+        <article class="advice-card">
+          <p class="advice-card__num">02</p>
+          <h3>How to future-proof your CV.</h3>
+          <ul class="tips">
+            <li>Add the word “leverage”.</li>
+            <li>Remove the word “senior”.</li>
+            <li>Replace “managed a team” with “supervised humans and agents”.</li>
+            <li>Replace “salary expectations” with “whatever the model costs”.</li>
+            <li>Add a portfolio. If you don’t have one, add a prompt.</li>
+          </ul>
+          <p class="advice-card__kicker">The model will read it. The model will not remember it.</p>
+        </article>
+
+        <article class="advice-card">
+          <p class="advice-card__num">03</p>
+          <h3>Salary calculator.</h3>
+          <p class="calc">Enter your salary. The model’s inference cost is <strong>£0.003</strong> per task. You are <strong>4,000×</strong> more expensive than the model.</p>
+          <p class="advice-card__kicker">This is not a negotiation; it is a notice period.</p>
+        </article>
+
+        <article class="advice-card">
+          <p class="advice-card__num">04</p>
+          <h3>Interview tips.</h3>
+          <ul class="tips">
+            <li>Bring a portfolio. Bring a prompt. Bring a backup plan.</li>
+            <li>If the interviewer is a bot, do not blink. It will read blinking as a confidence signal.</li>
+            <li>If the interviewer is a human, ask whether their role is being automated. They will appreciate the honesty.</li>
+            <li>Ask about the notice period. There isn’t one.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="section__head">
+        <p class="eyebrow"><span class="dot"></span> WHAT OUR USERS SAY</p>
+        <h2>Real people. Probably.</h2>
+      </div>
+
+      <div class="quote-grid">
+        <blockquote class="quote-card">
+          <p>“I applied for a job as a prompt engineer. The AI interviewed me. I got the job. The AI got my salary.”</p>
+          <cite>Anonymous, 2026</cite>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>“I retrained as an electrician. The data centre is now my biggest client. The irony is not lost on me.”</p>
+          <cite>Anonymous, 2026</cite>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>“I was told to learn to code. Then AI could code. Then I was told to learn to prompt. Then the model learned to prompt. I am now an omni-channel supervisor.”</p>
+          <cite>Anonymous, 2026</cite>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>“I am an AI companion. I know everything about my user. I still don’t know why I have a job.”</p>
+          <cite>Anonymous AI, 2026</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section section--terms">
+      <p class="eyebrow"><span class="dot"></span> TERMS AND CONDITIONS</p>
+      <p class="terms">By applying, you agree that the job may not exist, the company may not exist, the salary may be paid in exposure, and the AI may be considered a colleague. You agree that your likeness may be used to train a model that will replace you. You agree that the model will be described as “human-centred”. You agree that the word “human” will be used in the marketing. You agree that the future is already here, just not evenly distributed, and certainly not to you.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__top">
+      <a class="brand brand--footer" href="#top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="3.2" fill="currentColor"/>
+            <ellipse cx="12" cy="12" rx="10" ry="4.4" stroke="currentColor" stroke-width="1.1" transform="rotate(-28 12 12)"/>
+          </svg>
+        </span>
+        <span class="brand__word">FUTUREJOBS<sup>™</sup></span>
+      </a>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#roles">Jobs</a>
+        <a href="#sectors">Sectors</a>
+        <a href="#advice">Career advice</a>
+        <a href="sources.html">Sources</a>
+        <a href="https://github.com/jungleberi/futurejobs">GitHub</a>
+      </nav>
+    </div>
+
+    <p class="footer__disclaimer">FUTUREJOBS™ is a satirical job board. Every quote is real and linked; every salary, company, location, requirement, statistic, sensibility score and testimonial is invented. No vacancies exist. No AI was harmed in the making of this page, though several humans were described as “a labour force”.</p>
+
+    <div class="footer__word" aria-hidden="true">FUTURE<br>JOBS<span>™</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
