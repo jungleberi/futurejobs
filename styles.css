@@ -752,6 +752,138 @@ img, svg { display: block; max-width: 100%; }
   letter-spacing: 0.06em;
 }
 
+.job-card__market {
+  margin: 0;
+  padding: 8px 0 0 12px;
+  border-left: 2px solid var(--amber);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.03em;
+  line-height: 1.55;
+  color: var(--amber);
+}
+
+/* --------------------------------------------------------------------------
+   New titles sidebar
+   -------------------------------------------------------------------------- */
+
+.new-titles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.new-title-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.008));
+}
+
+.new-title-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.new-title-card__tag {
+  padding: 5px 9px;
+  border: 1px solid;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.new-title-card__tag--quote {
+  color: var(--lime);
+  border-color: rgba(200, 255, 63, 0.35);
+  background: rgba(200, 255, 63, 0.08);
+}
+
+.new-title-card__tag--posting {
+  color: var(--cyan);
+  border-color: rgba(110, 231, 255, 0.32);
+  background: rgba(110, 231, 255, 0.06);
+}
+
+.new-title-card__tag--nonhuman {
+  color: var(--violet);
+  border-color: rgba(183, 156, 255, 0.35);
+  background: rgba(183, 156, 255, 0.07);
+}
+
+.new-title-card__date {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  color: var(--muted-2);
+}
+
+.new-title-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.new-title-card__role {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.new-title-card blockquote {
+  margin: 0;
+  padding: 12px 14px;
+  border-left: 2px solid var(--line-strong);
+  border-radius: 0 8px 8px 0;
+  background: rgba(255, 255, 255, 0.02);
+  color: #c9cdd2;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.new-title-card cite {
+  display: block;
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  font-style: normal;
+  color: var(--muted);
+}
+
+.new-title-card__note {
+  margin: 0;
+  color: #c9cdd2;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.new-title-card__source {
+  width: fit-content;
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  color: var(--lime);
+  text-decoration: none;
+}
+
+.new-title-card__source:hover { text-decoration: underline; }
+
 /* --------------------------------------------------------------------------
    Sectors / strips
    -------------------------------------------------------------------------- */
@@ -1186,6 +1318,7 @@ img, svg { display: block; max-width: 100%; }
   .hero__visual { max-width: 460px; margin: 0 auto; }
   .score-grid { grid-template-columns: 1fr 1fr; }
   .score-card:last-child { grid-column: 1 / -1; }
+  .new-titles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 860px) {
@@ -1214,6 +1347,7 @@ img, svg { display: block; max-width: 100%; }
   .sort select { flex: 1; }
   .score-grid { grid-template-columns: 1fr; }
   .score-card:last-child { grid-column: auto; }
+  .new-titles-grid { grid-template-columns: 1fr; }
   .footer__top { flex-direction: column; align-items: flex-start; }
   .footer__nav { gap: 14px 18px; }
   .footer__word { font-size: clamp(4rem, 22vw, 9rem); }

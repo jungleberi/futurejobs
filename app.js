@@ -190,6 +190,8 @@ const jobs = [
       "One round with a human, one round with the AI that will replace you. The AI is friendlier.",
     fine:
       "Career progression: Prompt Engineer → Senior Prompt Engineer → the model gets better → unemployed.",
+    market:
+      "Market update: one open posting left on 1 December 2026 — 133 days old. The title is fading; the skill is not.",
     quotes: [
       {
         text:
@@ -402,6 +404,143 @@ const jobs = [
           "https://finance.yahoo.com/news/steve-harvey-says-ai-help-161453077.html"
       }
     ]
+  },
+  {
+    id: "manager-of-agents",
+    category: "ai-native",
+    label: "AI-native",
+    status: "Hiring (every IC)",
+    statusClass: "hiring",
+    title: "Manager of Agents",
+    company: "Microsoft (every team)",
+    location: "Remote / the org chart",
+    salary: "One salary, one token budget",
+    contract: "Full-time, formerly an IC",
+    sensibility: 2,
+    blurb:
+      "Every employee is now a manager. Their direct reports are agents. Their budget is tokens. Their performance review is a dashboard. The org chart has a subscription, and the subscription has a headcount.",
+    requirements: [
+      "Must be an individual contributor.",
+      "Must manage a team of agents.",
+      "Must negotiate a token budget before the first stand-up.",
+      "Must not ask for headcount; ask for tokens instead.",
+      "Must be comfortable with the phrase “my agent will do that” in every meeting."
+    ],
+    interview:
+      "One human, one token budget, one agent that will attend the interview on your behalf. The agent will be hired; you will be cc’d.",
+    fine:
+      "Benefits: a token budget, a dashboard, and the quiet realization that your manager is also an agent.",
+    quotes: [
+      {
+        text:
+          "All ICs are now managers of agents with a token budget.",
+        who: "Satya Nadella, Microsoft, 2026-11-18 (recap)",
+        url: "https://x.com/petergyang/status/2122827205382431150"
+      }
+    ]
+  },
+  {
+    id: "intern-in-the-loop",
+    category: "ai-native",
+    label: "AI-native",
+    status: "Hiring (one per agent swarm)",
+    statusClass: "hiring",
+    title: "Intern in the Loop",
+    company: "Any sufficiently agentic executive",
+    location: "Between the agent and the unread list",
+    salary: "Unpaid, probably",
+    contract: "Internship, indefinite",
+    sensibility: 1,
+    blurb:
+      "A human intern whose job is to read the agentic spam so the executive doesn’t have to. The intern is the last line of defence between the model and the inbox. The model is not aware of the intern. The intern is aware of the model.",
+    requirements: [
+      "Must be human.",
+      "Must have a high tolerance for irrelevant information.",
+      "Must be able to prune “Agentic Spam” before it reaches the principal.",
+      "Must not be replaced by an AI until the end of the internship.",
+      "Must not ask what “Agent Anxiety” is; you will find out."
+    ],
+    interview:
+      "The agent will screen you. If you pass, the executive will never meet you.",
+    fine:
+      "Benefits: exposure to the executive’s unread list. Literal exposure.",
+    quotes: [
+      {
+        text:
+          "All the more reason to have an intern in the loop, and the models to be able to prune what ends up being Agentic Spam. Agent Anxiety. Who knew lol.",
+        who: "Mark Cuban, X, 2026-12-06",
+        url: "https://x.com/mcuban/status/2129695782836056164"
+      }
+    ]
+  },
+  {
+    id: "ai-assistant-human",
+    category: "ai-native",
+    label: "AI-native",
+    status: "Hiring (ITI trade)",
+    statusClass: "hiring",
+    title: "AI Assistant (Human)",
+    company: "Industrial Training Institutes, India",
+    location: "Lucknow / every ITI",
+    salary: "Trainee stipend; the AI gets the equity",
+    contract: "Course, one to two years",
+    sensibility: 2,
+    blurb:
+      "A human qualifies as an “AI assistant.” The AI is the system; the human is the assistant. The role is a trade course, which means someone has written a syllabus for being the assistant to a model that has read the syllabus.",
+    requirements: [
+      "Must be human.",
+      "Must complete an ITI course in “AI assistants”.",
+      "Must assist the AI, not the other way round.",
+      "Must be comfortable with the job title being the thing the AI is supposed to be.",
+      "Must not ask who assists whom."
+    ],
+    interview:
+      "A practical exam. The AI grades it. The human invigilates.",
+    fine:
+      "Career progression: AI Assistant → Senior AI Assistant → the AI learns to assist itself → you teach the next batch.",
+    quotes: [
+      {
+        text:
+          "Today, more than 30 new-age trades are being taught in ITIs. As was mentioned by Gen Z representatives, courses now include aeronautical structures, AI assistants, cyber security assistants, drone technicians, green hydrogen technicians, industrial robotics, electric vehicles, animation and special effects, semiconductor technicians, and many more.",
+        who: "Narendra Modi, 2026-11-21",
+        url:
+          "https://www.narendramodi.in/text-of-prime-minister-narendra-modi-s-address-during-participation-in-kaushal-deekshant-samaroh-in-lucknow-uttar-pradesh-21st-november-twenty-twenty-six"
+      }
+    ]
+  },
+  {
+    id: "robotaxi-fleet-owner",
+    category: "frontier",
+    label: "Frontier",
+    status: "Coming soon",
+    statusClass: "soon",
+    title: "Robotaxi Fleet Owner",
+    company: "Tesla (eventually)",
+    location: "Austin / your driveway",
+    salary: "20 cars × 24/7; you keep the depreciation",
+    contract: "Asset owner, not driver",
+    sensibility: 1,
+    blurb:
+      "Own 20 robotaxis. They drive for you 24/7. You make way more money. You are not behind the wheel. You are behind the lease. The car is the employee; you are the landlord; the robot is the tenant.",
+    requirements: [
+      "Must own or lease up to 20 autonomous vehicles.",
+      "Must be comfortable with the phrase “it doesn’t have to be you behind the wheel”.",
+      "Must understand that the fleet earns while you sleep, and depreciates while you sleep.",
+      "Must not ask who cleans the cars."
+    ],
+    interview:
+      "A lease application. The car will interview you.",
+    fine:
+      "Benefits: passive income, active depreciation, and a fleet that never asks for a day off.",
+    quotes: [
+      {
+        text:
+          "Let's say you're an Uber driver, okay? What would you prefer? That you're always driving the car, or that you run a fleet and you own a fleet of autonomous vehicles? … you own 20 vehicles and they're driving for you 24/7. And you're making way more money. And it doesn't have to be you behind the wheel.",
+        who: "Elon Musk, Tim Pool podcast, 2026-12-06",
+        url:
+          "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/"
+      }
+    ]
   }
 ];
 
@@ -428,6 +567,7 @@ function searchText(job) {
     job.status,
     job.interview,
     job.fine,
+    job.market || "",
     ...job.requirements,
     ...job.quotes.map((q) => q.text)
   ]
@@ -477,6 +617,7 @@ function cardTemplate(job) {
         <span>${escapeHtml(job.salary)}</span>
       </p>
       <p class="job-card__blurb">${escapeHtml(job.blurb)}</p>
+      ${job.market ? `<p class="job-card__market">${escapeHtml(job.market)}</p>` : ""}
       <div class="sensibility">
         <div class="sensibility__label"><span>Sensibility</span><strong>${job.sensibility}/10</strong></div>
         <div class="sensibility__track"><span class="sensibility__fill" style="width:${job.sensibility * 10}%"></span></div>
